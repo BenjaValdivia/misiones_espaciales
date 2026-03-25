@@ -10,7 +10,7 @@ A través de la manipulación y visualización de datos, este notebook responde 
 4. ¿Qué meses son los más populares para los lanzamientos?
 5. ¿Se han vuelto más seguras las misiones espaciales o las tasas de fracaso se mantienen?
 
-## 🛠️ Stack Tecnológico
+## Tecnológias a utilizar
 * **Lenguaje:** Python 3.x
 * **Manipulación de Datos:** Pandas, NumPy
 * **Visualización:** Matplotlib, Seaborn
